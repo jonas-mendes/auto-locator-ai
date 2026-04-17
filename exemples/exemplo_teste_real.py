@@ -1,9 +1,6 @@
-import sys
-import os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../core"))
 
-from smart_driver import SmartDriver
-import api_client
+from core.smart_driver import SmartDriver
+from core import api_client
 
 print("=== Exemplo de Teste Real com SmartDriver ===\n")
 

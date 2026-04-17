@@ -2,7 +2,7 @@ from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
 import requests
-import api_client
+from core import api_client
 import time
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
